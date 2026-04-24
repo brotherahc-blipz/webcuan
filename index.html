@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeknoKita - Portal Teknologi & Tips Digital Terbaru</title>
+    <meta name="description" content="TeknoKita - Portal berita teknologi, tips digital, tutorial gadget, dan review produk terbaru. Informasi terpercaya untuk kehidupan digital Anda.">
+    <meta name="keywords" content="teknologi, tips digital, tutorial, gadget, smartphone, internet, software">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="TeknoKita">
+    <link rel="canonical" href="https://darknet-pool.xyz">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="TeknoKita - Portal Teknologi & Tips Digital">
+    <meta property="og:description" content="Portal berita teknologi, tips digital, dan tutorial terlengkap.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://darknet-pool.xyz/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200">
+
+    <!-- Google AdSense Script (Ditambahkan di sini) -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1380549280536489" crossorigin="anonymous"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #1a73e8;
+            --primary-dark: #1557b0;
+            --secondary: #34a853;
+            --accent: #ea4335;
+            --dark: #202124;
+            --gray-900: #2d2d2d;
+            --gray-700: #5f6368;
+            --gray-500: #9aa0a6;
+            --gray-300: #dadce0;
+            --gray-100: #f1f3f4;
+            --white: #ffffff;
+            --bg: #f8f9fa;
+            --shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.06);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.06);
+            --shadow-lg: 0 10px 25px rgba(0,0,0,0.1), 0 6px 10px rgba(0,0,0,0.08);
+            --radius: 12px;
+            --radius-sm: 8px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--gray-900);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; transition: all 0.2s ease; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* ===== HEADER ===== */
+        .top-bar {
+            background: var(--dark);
+            color: var(--gray-300);
+            font-size: 0.8rem;
+            padding: 6px 0;
+        }
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .top-bar a { color: var(--gray-300); margin-left: 15px; }
+        .top-bar a:hover { color: var(--white); }
+
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-main { padding: 12px 0; }
+        .header-main .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            background: linear-gradient(135deg, var(--primary), #4285f4);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 800;
+            font-size: 1.2rem;
+        }
+        .logo-text h1 { font-size: 1.5rem; font-weight: 800; color: var(--dark); letter-spacing: -0.5px; }
+        .logo-text span { font-size: 0.7rem; color: var(--gray-500); text-transform: uppercase; letter-spacing: 2px; }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            background: var(--gray-100);
+            border-radius: 50px;
+            padding: 8px 16px;
+            width: 300px;
+            border: 2px solid transparent;
+            transition: all 0.3s;
+        }
+        .search-box:focus-within {
+            border-color: var(--primary);
+            background: var(--white);
+            box-shadow: 0 0 0 3px rgba(26,115,232,0.15);
+        }
+        .search-box input {
+            border: none; background: transparent; outline: none; width: 100%; font-size: 0.9rem; color: var(--dark);
+        }
+        .search-box button { background: none; border: none; cursor: pointer; color: var(--gray-500); font-size: 1.1rem; }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+            padding: 5px;
+        }
+        .hamburger span { width: 25px; height: 3px; background: var(--dark); border-radius: 3px; transition: 0.3s; }
+
+        /* ===== NAVIGATION ===== */
+        nav { background: var(--white); border-top: 1px solid var(--gray-300); }
+        nav .container { display: flex; align-items: center; gap: 0; flex-wrap: wrap; }
+        nav a {
+            padding: 12px 18px;
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: var(--gray-700);
+            border-bottom: 3px solid transparent;
+            white-space: nowrap;
+        }
+        nav a:hover, nav a.active {
+            color: var(--primary);
+            border-bottom-color: var(--primary);
+            background: rgba(26,115,232,0.04);
+        }
+
+        /* ===== CONTAINER ===== */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* ===== BREADCRUMB ===== */
+        .breadcrumb { padding: 12px 0; font-size: 0.82rem; color: var(--gray-500); }
+        .breadcrumb a { color: var(--primary); }
+        .breadcrumb span { margin: 0 6px; }
+
+        /* ===== HERO / FEATURED ===== */
+        .hero-section { padding: 30px 0; }
+        .hero-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px; min-height: 400px; }
+        .hero-main { position: relative; border-radius: var(--radius); overflow: hidden; cursor: pointer; }
+        .hero-main .hero-img { width: 100%; height: 100%; object-fit: cover; min-height: 400px; }
+        .hero-overlay {
+            position: absolute; bottom: 0; left: 0; right: 0; padding: 40px 30px 30px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.85)); color: white;
+        }
+        .hero-overlay .category-badge {
+            background: var(--primary); padding: 4px 14px; border-radius: 50px; font-size: 0.75rem;
+            font-weight: 600; text-transform: uppercase; letter-spacing: 1px; display: inline-block; margin-bottom: 12px;
+        }
+        .hero-overlay h2 { font-size: 1.8rem; font-weight: 700; line-height: 1.3; margin-bottom: 10px; }
+        .hero-overlay p { font-size: 0.9rem; opacity: 0.85; line-height: 1.5; }
+        .hero-meta { display: flex; align-items: center; gap: 15px; margin-top: 12px; font-size: 0.8rem; opacity: 0.75; }
+        .hero-sidebar { display: flex; flex-direction: column; gap: 20px; }
+        .hero-side-card { flex: 1; position: relative; border-radius: var(--radius); overflow: hidden; cursor: pointer; }
+        .hero-side-card .hero-img { width: 100%; height: 100%; object-fit: cover; min-height: 190px; }
+        .hero-side-card .hero-overlay h3 { font-size: 1.05rem; font-weight: 600; line-height: 1.3; }
+
+        /* ===== SECTION TITLES ===== */
+        .section-header {
+            display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;
+            padding-bottom: 15px; border-bottom: 2px solid var(--gray-300);
+        }
+        .section-header h2 {
+            font-size: 1.4rem; font-weight: 700; color: var(--dark); position: relative; padding-left: 15px;
+        }
+        .section-header h2::before {
+            content: ''; position: absolute; left: 0; top: -17px; bottom: -17px; width: 4px;
+            background: var(--primary); border-radius: 2px;
+        }
+        .section-header a { color: var(--primary); font-size: 0.88rem; font-weight: 500; }
+        .section-header a:hover { text-decoration: underline; }
+
+        /* ===== MAIN LAYOUT ===== */
+        .main-layout { display: grid; grid-template-columns: 1fr 340px; gap: 30px; padding: 10px 0 50px; }
+
+        /* ===== ARTICLE CARDS ===== */
+        .articles-grid { display: grid; gap: 25px; }
+        .article-card {
+            background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);
+            transition: all 0.3s; display: flex; gap: 0; cursor: pointer;
+        }
+        .article-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+        .article-card .card-img { width: 260px; min-height: 180px; flex-shrink: 0; object-fit: cover; }
+        .article-card .card-content { padding: 20px; display: flex; flex-direction: column; justify-content: center; }
+        .card-content .category-badge {
+            display: inline-block; background: rgba(26,115,232,0.1); color: var(--primary); padding: 3px 12px;
+            border-radius: 50px; font-size: 0.72rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.5px; margin-bottom: 8px; width: fit-content;
+        }
+        .card-content h3 { font-size: 1.1rem; font-weight: 600; line-height: 1.4; margin-bottom: 8px; color: var(--dark); }
+        .card-content h3:hover { color: var(--primary); }
+        .card-content p {
+            font-size: 0.88rem; color: var(--gray-700); line-height: 1.6; margin-bottom: 12px;
+            display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+        }
+        .card-meta { display: flex; align-items: center; gap: 15px; font-size: 0.78rem; color: var(--gray-500); }
+        .card-meta .author { display: flex; align-items: center; gap: 6px; }
+        .card-meta .author-avatar { width: 24px; height: 24px; border-radius: 50%; background: var(--gray-300); }
+
+        /* ===== SIDEBAR ===== */
+        .sidebar { display: flex; flex-direction: column; gap: 25px; }
+        .sidebar-widget { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+        .widget-title {
+            font-size: 1rem; font-weight: 700; padding: 16px 20px; background: var(--gray-100);
+            border-bottom: 1px solid var(--gray-300); color: var(--dark);
+        }
+        .widget-content { padding: 15px 20px; }
+        .popular-post { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--gray-100); }
+        .popular-post:last-child { border-bottom: none; }
+        .popular-post .pp-thumb { width: 70px; height: 70px; border-radius: var(--radius-sm); object-fit: cover; flex-shrink: 0; }
+        .popular-post .pp-content h4 { font-size: 0.85rem; font-weight: 600; line-height: 1.4; margin-bottom: 4px; }
+        .popular-post .pp-content h4:hover { color: var(--primary); }
+        .popular-post .pp-content .pp-meta { font-size: 0.72rem; color: var(--gray-500); }
+        .tags-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+        .tags-cloud a {
+            background: var(--gray-100); color: var(--gray-700); padding: 5px 14px; border-radius: 50px;
+            font-size: 0.78rem; font-weight: 500; transition: all 0.2s;
+        }
+        .tags-cloud a:hover { background: var(--primary); color: var(--white); }
+        .newsletter-widget { background: linear-gradient(135deg, var(--primary), #4285f4); color: white; }
+        .newsletter-widget .widget-title { background: rgba(255,255,255,0.15); color: white; border-bottom: none; }
+        .newsletter-widget p { font-size: 0.85rem; opacity: 0.9; margin-bottom: 15px; }
+        .newsletter-widget input[type="email"] {
+            width: 100%; padding: 10px 14px; border: none; border-radius: var(--radius-sm);
+            font-size: 0.88rem; margin-bottom: 10px; outline: none;
+        }
+        .newsletter-widget button {
+            width: 100%; padding: 10px; background: var(--dark); color: white; border: none;
+            border-radius: var(--radius-sm); font-weight: 600; font-size: 0.88rem; cursor: pointer; transition: 0.2s;
+        }
+        .newsletter-widget button:hover { background: #000; }
+        .ad-container { margin: 20px 0; text-align: center; }
+        .ad-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; color: var(--gray-500); margin-bottom: 10px; }
+
+        /* ===== ARTICLE FULL PAGE ===== */
+        .article-full { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+        .article-full .article-hero-img { width: 100%; height: 400px; object-fit: cover; }
+        .article-full .article-body { padding: 40px; }
+        .article-full .article-body h2 { font-size: 2rem; font-weight: 800; line-height: 1.3; margin-bottom: 15px; color: var(--dark); }
+        .article-full .article-info {
+            display: flex; align-items: center; gap: 20px; padding-bottom: 25px; margin-bottom: 25px;
+            border-bottom: 1px solid var(--gray-300); font-size: 0.85rem; color: var(--gray-500);
+        }
+        .article-full .article-content { font-family: 'Merriweather', serif; font-size: 1.05rem; line-height: 1.9; color: var(--gray-900); }
+        .article-full .article-content h3 { font-family: 'Inter', sans-serif; font-size: 1.4rem; font-weight: 700; margin: 30px 0 15px; color: var(--dark); }
+        .article-full .article-content p { margin-bottom: 18px; }
+        .article-full .article-content ul, .article-full .article-content ol { margin: 15px 0; padding-left: 25px; }
+        .article-full .article-content li { margin-bottom: 8px; }
+        .article-full .article-content blockquote {
+            border-left: 4px solid var(--primary); padding: 15px 20px; margin: 20px 0;
+            background: var(--gray-100); border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+            font-style: italic; color: var(--gray-700);
+        }
+        .article-full .article-content .info-box {
+            background: rgba(26,115,232,0.08); border: 1px solid rgba(26,115,232,0.2); border-radius: var(--radius-sm);
+            padding: 20px; margin: 20px 0;
+        }
+        .article-full .article-content .info-box h4 { color: var(--primary); margin-bottom: 8px; font-family: 'Inter', sans-serif; }
+
+        /* ===== FOOTER ===== */
+        footer { background: var(--dark); color: var(--gray-300); padding: 50px 0 0; margin-top: 40px; }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .footer-about .logo { margin-bottom: 15px; }
+        .footer-about .logo-text h1 { color: white; }
+        .footer-about p { font-size: 0.88rem; line-height: 1.7; color: var(--gray-500); }
+        .footer-links h3 { color: white; font-size: 1rem; margin-bottom: 18px; }
+        .footer-links ul { list-style: none; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a { color: var(--gray-500); font-size: 0.88rem; }
+        .footer-links a:hover { color: var(--white); }
+        .footer-social { display: flex; gap: 10px; margin-top: 15px; }
+        .footer-social a {
+            width: 36px; height: 36px; background: rgba(255,255,255,0.1); border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; color: var(--gray-500); transition: all 0.2s;
+        }
+        .footer-social a:hover { background: var(--primary); color: white; }
+        .footer-bottom { padding: 20px 0; text-align: center; font-size: 0.82rem; color: var(--gray-500); }
+
+        /* ===== COOKIE BANNER ===== */
+        .cookie-banner {
+            position: fixed; bottom: 0; left: 0; right: 0; background: var(--dark); color: var(--gray-300);
+            padding: 15px 20px; z-index: 9999; display: flex; align-items: center; justify-content: space-between;
+            gap: 20px; box-shadow: 0 -4px 20px rgba(0,0,0,0.3);
+        }
+        .cookie-banner p { font-size: 0.85rem; flex: 1; }
+        .cookie-banner a { color: var(--primary); text-decoration: underline; }
+        .cookie-btn {
+            background: var(--primary); color: white; border: none; padding: 8px 24px; border-radius: 50px;
+            font-weight: 600; cursor: pointer; white-space: nowrap;
+        }
+
+        /* ===== BACK TO TOP ===== */
+        .back-to-top {
+            position: fixed; bottom: 80px; right: 20px; width: 44px; height: 44px;
+            background: var(--primary); color: white; border: none; border-radius: 50%;
+            font-size: 1.2rem; cursor: pointer; box-shadow: var(--shadow-md); display: none;
+            align-items: center; justify-content: center; z-index: 999; transition: 0.2s;
+        }
+        .back-to-top:hover { background: var(--primary-dark); }
+
+        /* ===== PAGE VISIBILITY ===== */
+        .page { display: none; }
+        .page.active { display: block; }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .main-layout { grid-template-columns: 1fr; }
+            .sidebar { display: grid; grid-template-columns: 1fr 1fr; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger { display: flex; }
+            .search-box { display: none; }
+            nav .container { flex-direction: column; display: none; }
+            nav .container.show { display: flex; }
+            nav a { width: 100%; border-bottom: 1px solid var(--gray-100); border-left: 3px solid transparent; }
+            nav a:hover, nav a.active { border-bottom: 1px solid var(--gray-100); border-left-color: var(--primary); }
+            .hero-grid { grid-template-columns: 1fr; }
+            .hero-sidebar { flex-direction: row; }
+            .article-card { flex-direction: column; }
+            .article-card .card-img { width: 100%; height: 200px; }
+            .sidebar { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+            .article-full .article-body { padding: 25px; }
+            .article-full .article-body h2 { font-size: 1.5rem; }
+            .cookie-banner { flex-direction: column; text-align: center; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-sidebar { flex-direction: column; }
+            .hero-overlay h2 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <span>📧 admin@darknet-pool.xyz | 📞 (021) 555-0123</span>
+            <div>
+                <a href="about.html">Tentang Kami</a>
+                <a href="contact.html">Kontak</a>
+                <a href="privacy.html">Kebijakan Privasi</a>
+                <a href="terms.html">Syarat & Ketentuan</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-main">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">TK</div>
+                    <div class="logo-text">
+                        <h1>TeknoKita</h1>
+                        <span>Portal Teknologi & Digital</span>
+                    </div>
+                </a>
+                <div class="search-box">
+                    <input type="text" placeholder="Cari artikel...">
+                    <button>🔍</button>
+                </div>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <div class="container" id="navMenu">
+                <a href="index.html" class="active">🏠 Beranda</a>
+                <a href="index.html">📱 Smartphone</a>
+                <a href="index.html">💻 Komputer</a>
+                <a href="index.html">🌐 Internet</a>
+                <a href="index.html">🎮 Gaming</a>
+                <a href="index.html">🔒 Keamanan</a>
+                <a href="ai.html">🤖 AI Tools</a>
+                <a href="admin.html">🔐 Admin</a>
+                <a href="about.html">📖 Tentang</a>
+                <a href="contact.html">✉️ Kontak</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===================== PAGE: HOME ===================== -->
+    <div id="page-home" class="page active">
+
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-main" onclick="showArticle(1)">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800" alt="AI Technology" class="hero-img">
+                        <div class="hero-overlay">
+                            <span class="category-badge">Featured</span>
+                            <h2>Revolusi AI di Tahun 2025: Bagaimana Kecerdasan Buatan Mengubah Kehidupan Sehari-hari</h2>
+                            <p>Kecerdasan buatan telah merambah ke berbagai aspek kehidupan, mulai dari kesehatan hingga transportasi. Simak perkembangan terbarunya.</p>
+                            <div class="hero-meta">
+                                <span>👤 Ahmad Fauzi</span>
+                                <span>📅 15 Januari 2025</span>
+                                <span>⏱️ 8 menit baca</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-sidebar">
+                        <div class="hero-side-card" onclick="showArticle(2)">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Smartphone" class="hero-img">
+                            <div class="hero-overlay">
+                                <span class="category-badge" style="background:var(--secondary)">Smartphone</span>
+                                <h3>Review Lengkap Smartphone Flagship 2025: Mana yang Paling Worth It?</h3>
+                            </div>
+                        </div>
+                        <div class="hero-side-card" onclick="showArticle(3)">
+                            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400" alt="Cybersecurity" class="hero-img">
+                            <div class="hero-overlay">
+                                <span class="category-badge" style="background:var(--accent)">Keamanan</span>
+                                <h3>10 Tips Melindungi Data Pribadi Anda di Era Digital</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad Slot Top -->
+        <div class="container">
+            <div class="ad-container">
+                <div class="ad-label">Iklan</div>
+                <!-- Iklan AdSense Feed Baru -->
+                <ins class="adsbygoogle"
+                     style="display:block"
+                     data-ad-client="ca-pub-1380549280536489"
+                     data-ad-slot="8684276587"
+                     data-ad-format="fluid"
+                     data-ad-layout-key="-6t+ep+2s-9-9x"
+                     data-full-width-responsive="true"></ins>
+                <script>
+                     (adsbygoogle = window.adsbygoogle || []).push({});
+                </script>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="container">
+            <div class="main-layout">
+                <!-- LEFT: ARTICLES -->
+                <div class="content-area">
+                    <div class="section-header">
+                        <h2>Artikel Terbaru</h2>
+                        <a href="#">Lihat Semua →</a>
+                    </div>
+                    <div class="articles-grid">
+                        <div class="article-card" onclick="showArticle(1)">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400" alt="AI Technology" class="card-img">
+                            <div class="card-content">
+                                <span class="category-badge">AI & Teknologi</span>
+                                <h3>Revolusi AI di Tahun 2025: Bagaimana Kecerdasan Buatan Mengubah Kehidupan</h3>
+                                <p>Kecerdasan buatan (AI) telah menjadi bagian tak terpisahkan dari kehidupan modern. Dari asisten virtual hingga diagnosa medis, AI terus bertransformasi dan memberikan dampak signifikan bagi masyarakat global.</p>
+                                <div class="card-meta">
+                                    <span class="author">👤 Ahmad Fauzi</span>
+                                    <span>📅 15 Jan 2025</span>
+                                    <span>⏱️ 8 min</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="article-card" onclick="showArticle(2)">
+                            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Smartphone Review" class="card-img">
+                            <div class="card-content">
+                                <span class="category-badge">Smartphone</span>
+                                <h3>Review Lengkap Smartphone Flagship 2025: Samsung vs iPhone vs Xiaomi</h3>
+                                <p>Persaingan smartphone flagship semakin ketat di tahun 2025. Setiap merek menghadirkan inovasi terbaru, mulai dari kamera 200MP hingga chipset bertenaga AI. Mana yang harus Anda pilih?</p>
+                                <div class="card-meta">
+                                    <span class="author">👤 Siti Rahma</span>
+                                    <span>📅 14 Jan 2025</span>
+                                    <span>⏱️ 10 min</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="article-card" onclick="showArticle(3)">
+                            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400" alt="Cybersecurity" class="card-img">
+                            <div class="card-content">
+                                <span class="category-badge">Keamanan Digital</span>
+                                <h3>10 Tips Penting Melindungi Data Pribadi Anda dari Ancaman Siber</h3>
+                                <p>Kejahatan siber semakin canggih dan mengancam keamanan data pribadi. Pelajari langkah-langkah esensial untuk melindungi informasi sensitif Anda dari hacker dan penjahat dunia maya.</p>
+                                <div class="card-meta">
+                                    <span class="author">👤 Budi Santoso</span>
+                                    <span>📅 13 Jan 2025</span>
+                                    <span>⏱️ 6 min</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="article-card" onclick="showArticle(4)">
+                            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400" alt="Web Development" class="card-img">
+                            <div class="card-content">
+                                <span class="category-badge">Tutorial</span>
+                                <h3>Cara Membuat Website Profesional untuk Pemula: Panduan Lengkap 2025</h3>
+                                <p>Membuat website sendiri kini semakin mudah berkat berbagai platform dan tools yang tersedia. Ikuti panduan langkah demi langkah ini untuk membangun website profesional dari nol.</p>
+                                <div class="card-meta">
+                                    <span class="author">👤 Diana Putri</span>
+                                    <span>📅 12 Jan 2025</span>
+                                    <span>⏱️ 12 min</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="article-card" onclick="showArticle(5)">
+                            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=400" alt="Gaming" class="card-img">
+                            <div class="card-content">
+                                <span class="category-badge">Gaming</span>
+                                <h3>10 Game Terbaik yang Wajib Dicoba di Tahun 2025</h3>
+                                <p>Industri gaming terus menghadirkan judul-judul menarik di tahun 2025. Dari game AAA hingga indie gem, berikut daftar game yang wajib ada di library Anda tahun ini.</p>
+                                <div class="card-meta">
+                                    <span class="author">👤 Reza Pratama</span>
+                                    <span>📅 11 Jan 2025</span>
+                                    <span>⏱️ 7 min</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="article-card" onclick="showArticle(6)">
+                            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400" alt="Internet WiFi" class="card-img">
+                            <div class="card-content">
+                                <span class="category-badge">Internet</span>
+                                <h3>Panduan Lengkap Memilih Paket Internet Rumah Terbaik 2025</h3>
+                                <p>Koneksi internet yang cepat dan stabil menjadi kebutuhan utama di era digital. Bandingkan berbagai provider dan paket internet rumah untuk menemukan yang paling sesuai dengan kebutuhan Anda.</p>
+                                <div class="card-meta">
+                                    <span class="author">👤 Ahmad Fauzi</span>
+                                    <span>📅 10 Jan 2025</span>
+                                    <span>⏱️ 9 min</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="article-card" onclick="showArticle(7)">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400" alt="Mobile Apps" class="card-img">
+                            <div class="card-content">
+                                <span class="category-badge">Tips & Trik</span>
+                                <h3>7 Aplikasi Produktivitas yang Wajib Ada di Smartphone Anda</h3>
+                                <p>Tingkatkan produktivitas harian Anda dengan aplikasi-aplikasi terbaik yang tersedia di Android dan iOS. Dari manajemen tugas hingga catatan digital, berikut rekomendasi lengkapnya.</p>
+                                <div class="card-meta">
+                                    <span class="author">👤 Siti Rahma</span>
+                                    <span>📅 9 Jan 2025</span>
+                                    <span>⏱️ 5 min</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="article-card" onclick="showArticle(8)">
+                            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400" alt="Laptop" class="card-img">
+                            <div class="card-content">
+                                <span class="category-badge">Komputer</span>
+                                <h3>Laptop Terbaik untuk Kerja dan Kuliah di Tahun 2025</h3>
+                                <p>Memilih laptop yang tepat sangat penting untuk menunjang produktivitas. Kami merangkum rekomendasi laptop terbaik dengan berbagai budget, dari entry-level hingga premium.</p>
+                                <div class="card-meta">
+                                    <span class="author">👤 Budi Santoso</span>
+                                    <span>📅 8 Jan 2025</span>
+                                    <span>⏱️ 11 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="text-align:center; margin-top:30px;">
+                        <button class="btn-primary" style="padding:12px 40px; background:var(--primary); color:white; border:none; border-radius:8px; cursor:pointer;">Muat Lebih Banyak</button>
+                    </div>
+                </div>
+
+                <!-- RIGHT: SIDEBAR -->
+                <aside class="sidebar">
+                    <div class="sidebar-widget newsletter-widget">
+                        <div class="widget-title">📬 Newsletter</div>
+                        <div class="widget-content">
+                            <p>Dapatkan artikel terbaru langsung di inbox Anda. Gratis dan tanpa spam!</p>
+                            <input type="email" placeholder="Masukkan email Anda...">
+                            <button>Berlangganan Gratis</button>
+                        </div>
+                    </div>
+
+                    <!-- Ad Slot Sidebar 1 -->
+                    <div class="ad-container">
+                        <div class="ad-label">Iklan</div>
+                        <ins class="adsbygoogle"
+                             style="display:block"
+                             data-ad-client="ca-pub-1380549280536489"
+                             data-ad-slot="8684276587"
+                             data-ad-format="rectangle"
+                             data-full-width-responsive="true"></ins>
+                        <script>
+                             (adsbygoogle = window.adsbygoogle || []).push({});
+                        </script>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <div class="widget-title">🔥 Artikel Populer</div>
+                        <div class="widget-content">
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=100" alt="AI" class="pp-thumb">
+                                <div class="pp-content">
+                                    <h4 onclick="showArticle(1)">Revolusi AI di Tahun 2025</h4>
+                                    <span class="pp-meta">📅 15 Jan 2025 • 👁️ 12.5K views</span>
+                                </div>
+                            </div>
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=100" alt="Smartphone" class="pp-thumb">
+                                <div class="pp-content">
+                                    <h4 onclick="showArticle(2)">Review Smartphone Flagship 2025</h4>
+                                    <span class="pp-meta">📅 14 Jan 2025 • 👁️ 9.8K views</span>
+                                </div>
+                            </div>
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=100" alt="Security" class="pp-thumb">
+                                <div class="pp-content">
+                                    <h4 onclick="showArticle(3)">Tips Melindungi Data Pribadi</h4>
+                                    <span class="pp-meta">📅 13 Jan 2025 • 👁️ 8.2K views</span>
+                                </div>
+                            </div>
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=100" alt="Website" class="pp-thumb">
+                                <div class="pp-content">
+                                    <h4 onclick="showArticle(4)">Cara Membuat Website Profesional</h4>
+                                    <span class="pp-meta">📅 12 Jan 2025 • 👁️ 7.1K views</span>
+                                </div>
+                            </div>
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=100" alt="Gaming" class="pp-thumb">
+                                <div class="pp-content">
+                                    <h4 onclick="showArticle(5)">10 Game Terbaik 2025</h4>
+                                    <span class="pp-meta">📅 11 Jan 2025 • 👁️ 6.5K views</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sidebar-widget">
+                        <div class="widget-title">🏷️ Tags Populer</div>
+                        <div class="widget-content">
+                            <div class="tags-cloud">
+                                <a href="#">Android</a><a href="#">iPhone</a><a href="#">AI</a><a href="#">Laptop</a>
+                                <a href="#">Gaming</a><a href="#">WiFi</a><a href="#">Keamanan</a><a href="#">Tutorial</a>
+                                <a href="#">Aplikasi</a><a href="#">Windows</a><a href="#">MacOS</a><a href="#">IoT</a>
+                                <a href="#">5G</a><a href="#">Blockchain</a><a href="#">Cloud</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ad Slot Sidebar 2 -->
+                    <div class="ad-container">
+                        <div class="ad-label">Iklan</div>
+                        <ins class="adsbygoogle"
+                             style="display:block"
+                             data-ad-client="ca-pub-1380549280536489"
+                             data-ad-slot="8684276587"
+                             data-ad-format="rectangle"
+                             data-full-width-responsive="true"></ins>
+                        <script>
+                             (adsbygoogle = window.adsbygoogle || []).push({});
+                        </script>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== PAGE: ARTICLE FULL ===================== -->
+    <div id="page-article" class="page">
+        <div class="container" style="padding-top:20px;">
+            <div class="breadcrumb">
+                <a href="#" onclick="showPage('page-home')">Beranda</a> <span>›</span>
+                <a href="#" id="article-breadcrumb-cat">AI & Teknologi</a> <span>›</span>
+                <span id="article-breadcrumb-title">Judul Artikel</span>
+            </div>
+            <div class="main-layout">
+                <div class="content-area">
+                    <article class="article-full">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200" alt="Article" class="article-hero-img" id="article-hero-img">
+                        <div class="article-body">
+                            <h2 id="article-title">Revolusi AI di Tahun 2025: Bagaimana Kecerdasan Buatan Mengubah Kehidupan Sehari-hari</h2>
+                            <div class="article-info">
+                                <span>👤 <strong id="article-author">Ahmad Fauzi</strong></span>
+                                <span>📅 <span id="article-date">15 Januari 2025</span></span>
+                                <span>⏱️ <span id="article-read">8 menit baca</span></span>
+                                <span>👁️ 12.543 views</span>
+                            </div>
+
+                            <!-- Ad Slot di tengah artikel -->
+                            <div class="ad-container" style="margin: 30px 0;">
+                                <div class="ad-label">Iklan</div>
+                                <ins class="adsbygoogle"
+                                     style="display:block"
+                                     data-ad-client="ca-pub-1380549280536489"
+                                     data-ad-slot="8684276587"
+                                     data-ad-format="fluid"
+                                     data-ad-layout-key="-6t+ep+2s-9-9x"
+                                     data-full-width-responsive="true"></ins>
+                                <script>
+                                     (adsbygoogle = window.adsbygoogle || []).push({});
+                                </script>
+                            </div>
+
+                            <div class="article-content" id="article-content">
+                                <!-- Dynamic content will be inserted here -->
+                            </div>
+
+                            <!-- Tags -->
+                            <div style="margin-top:30px; padding-top:20px; border-top:1px solid var(--gray-300);">
+                                <strong style="font-size:0.9rem;">Tags:</strong>
+                                <div class="tags-cloud" style="margin-top:10px;">
+                                    <a href="#">AI</a>
+                                    <a href="#">Teknologi</a>
+                                    <a href="#">Machine Learning</a>
+                                    <a href="#">Inovasi</a>
+                                    <a href="#">2025</a>
+                                </div>
+                            </div>
+
+                            <!-- Share -->
+                            <div style="margin-top:20px; padding:20px; background:var(--gray-100); border-radius:var(--radius-sm); text-align:center;">
+                                <strong style="font-size:0.9rem;">Bagikan Artikel Ini:</strong>
+                                <div style="margin-top:10px; display:flex; justify-content:center; gap:10px; flex-wrap:wrap;">
+                                    <a href="#" style="padding:8px 20px; background:#1877f2; color:white; border-radius:50px; font-size:0.85rem; font-weight:500;">Facebook</a>
+                                    <a href="#" style="padding:8px 20px; background:#1da1f2; color:white; border-radius:50px; font-size:0.85rem; font-weight:500;">Twitter</a>
+                                    <a href="#" style="padding:8px 20px; background:#25d366; color:white; border-radius:50px; font-size:0.85rem; font-weight:500;">WhatsApp</a>
+                                    <a href="#" style="padding:8px 20px; background:#0077b5; color:white; border-radius:50px; font-size:0.85rem; font-weight:500;">LinkedIn</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Related Articles -->
+                    <div style="margin-top:30px;">
+                        <div class="section-header">
+                            <h2>Artikel Terkait</h2>
+                        </div>
+                        <div class="articles-grid">
+                            <div class="article-card" onclick="showArticle(4)">
+                                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400" alt="Web Dev" class="card-img">
+                                <div class="card-content">
+                                    <span class="category-badge">Tutorial</span>
+                                    <h3>Cara Membuat Website Profesional untuk Pemula</h3>
+                                    <p>Panduan lengkap membangun website dari nol menggunakan platform modern.</p>
+                                </div>
+                            </div>
+                            <div class="article-card" onclick="showArticle(3)">
+                                <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400" alt="Security" class="card-img">
+                                <div class="card-content">
+                                    <span class="category-badge">Keamanan</span>
+                                    <h3>10 Tips Melindungi Data Pribadi dari Ancaman Siber</h3>
+                                    <p>Langkah-langkah esensial menjaga keamanan data di era digital.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar (same as home) -->
+                <aside class="sidebar">
+                    <div class="sidebar-widget newsletter-widget">
+                        <div class="widget-title">📬 Newsletter</div>
+                        <div class="widget-content">
+                            <p>Dapatkan artikel terbaru langsung di inbox Anda!</p>
+                            <input type="email" placeholder="Masukkan email Anda...">
+                            <button>Berlangganan Gratis</button>
+                        </div>
+                    </div>
+
+                    <!-- Ad Slot Sidebar Artikel -->
+                    <div class="ad-container">
+                        <div class="ad-label">Iklan</div>
+                        <ins class="adsbygoogle"
+                             style="display:block"
+                             data-ad-client="ca-pub-1380549280536489"
+                             data-ad-slot="8684276587"
+                             data-ad-format="rectangle"
+                             data-full-width-responsive="true"></ins>
+                        <script>
+                             (adsbygoogle = window.adsbygoogle || []).push({});
+                        </script>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <div class="widget-title">🔥 Artikel Populer</div>
+                        <div class="widget-content">
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=100" alt="Smartphone" class="pp-thumb">
+                                <div class="pp-content">
+                                    <h4 onclick="showArticle(2)">Review Smartphone Flagship 2025</h4>
+                                    <span class="pp-meta">📅 14 Jan • 👁️ 9.8K</span>
+                                </div>
+                            </div>
+                            <div class="popular-post">
+                                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=100" alt="Gaming" class="pp-thumb">
+                                <div class="pp-content">
+                                    <h4 onclick="showArticle(5)">10 Game Terbaik 2025</h4>
+                                    <span class="pp-meta">📅 11 Jan • 👁️ 6.5K</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <div class="logo-icon">TK</div>
+                        <div class="logo-text"><h1>TeknoKita</h1></div>
+                    </div>
+                    <p>Portal berita dan informasi teknologi terpercaya di Indonesia. Menyajikan review, tutorial, tips, dan berita terkini seputar dunia teknologi dan digital.</p>
+                    <div class="footer-social">
+                        <a href="#">f</a><a href="#">𝕏</a><a href="#">in</a><a href="#">▶</a><a href="#">📷</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Kategori</h3>
+                    <ul>
+                        <li><a href="#">Smartphone</a></li>
+                        <li><a href="#">Komputer & Laptop</a></li>
+                        <li><a href="#">Internet & WiFi</a></li>
+                        <li><a href="#">Gaming</a></li>
+                        <li><a href="#">Keamanan Digital</a></li>
+                        <li><a href="#">AI & Machine Learning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Halaman</h3>
+                    <ul>
+                        <li><a href="about.html">Tentang Kami</a></li>
+                        <li><a href="contact.html">Hubungi Kami</a></li>
+                        <li><a href="privacy.html">Kebijakan Privasi</a></li>
+                        <li><a href="terms.html">Syarat & Ketentuan</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Artikel Terbaru</h3>
+                    <ul>
+                        <li><a href="#" onclick="showArticle(1)">Revolusi AI 2025</a></li>
+                        <li><a href="#" onclick="showArticle(2)">Review Flagship 2025</a></li>
+                        <li><a href="#" onclick="showArticle(3)">Tips Keamanan Data</a></li>
+                        <li><a href="#" onclick="showArticle(4)">Buat Website Profesional</a></li>
+                        <li><a href="#" onclick="showArticle(5)">Game Terbaik 2025</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TeknoKita. All rights reserved. | Dibuat dengan ❤️ di Indonesia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- COOKIE BANNER -->
+    <div class="cookie-banner" id="cookieBanner">
+        <p>🍪 Website ini menggunakan cookies untuk meningkatkan pengalaman Anda. Dengan melanjutkan, Anda menyetujui penggunaan cookies kami. <a href="privacy.html">Pelajari lebih lanjut</a></p>
+        <button class="cookie-btn" onclick="acceptCookies()">Saya Mengerti</button>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script>
+        // ===== ARTICLE DATA =====
+        const articles = {
+            1: {
+                title: "Revolusi AI di Tahun 2025: Bagaimana Kecerdasan Buatan Mengubah Kehidupan Sehari-hari",
+                author: "Ahmad Fauzi",
+                date: "15 Januari 2025",
+                readTime: "8 menit baca",
+                category: "AI & Teknologi",
+                image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200",
+                content: `
+                    <p>Kecerdasan buatan atau Artificial Intelligence (AI) telah menjadi salah satu teknologi paling transformatif di abad ke-21. Di tahun 2025, kita menyaksikan percepatan adopsi AI yang belum pernah terjadi sebelumnya di berbagai sektor kehidupan. Dari asisten virtual hingga sistem diagnosa medis, AI terus bertransformasi dan memberikan dampak signifikan bagi masyarakat global.</p>
+
+                    <h3>Perkembangan AI di Tahun 2025</h3>
+                    <p>Tahun 2025 menandai era baru dalam perkembangan AI. Model bahasa besar (Large Language Models) telah berevolusi menjadi sistem multimodal yang mampu memahami dan menghasilkan teks, gambar, audio, dan video secara bersamaan. Kemampuan ini membuka peluang baru yang sebelumnya tidak terbayangkan.</p>
+
+                    <div class="info-box">
+                        <h4>💡 Tahukah Anda?</h4>
+                        <p>Pada tahun 2025, pasar AI global diperkirakan mencapai nilai lebih dari $300 miliar, dengan tingkat pertumbuhan tahunan lebih dari 35%.</p>
+                    </div>
+
+                    <p>Kesimpulannya, revolusi AI di tahun 2025 bukan hanya tentang teknologi canggih, tetapi tentang bagaimana teknologi tersebut dapat meningkatkan kualitas hidup manusia secara keseluruhan.</p>
+                `
+            },
+            2: {
+                title: "Review Lengkap Smartphone Flagship 2025: Samsung vs iPhone vs Xiaomi",
+                author: "Siti Rahma",
+                date: "14 Januari 2025",
+                readTime: "10 menit baca",
+                category: "Smartphone",
+                image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200",
+                content: `
+                    <p>Pasar smartphone flagship di tahun 2025 semakin kompetitif. Tiga raksasa teknologi—Samsung, Apple, dan Xiaomi—saling beradu menghadirkan perangkat terbaik mereka. Dalam review komprehensif ini, kami akan membandingkan ketiga flagship terbaru dari segi desain, performa, kamera, baterai, dan value for money.</p>
+
+                    <div class="info-box">
+                        <h4>🏆 Kesimpulan Kami</h4>
+                        <p>Jika Anda mencari kamera terbaik: <strong>Samsung Galaxy S25 Ultra</strong>. Jika Anda menginginkan ekosistem dan update jangka panjang: <strong>iPhone 16 Pro Max</strong>. Jika Anda ingin value terbaik: <strong>Xiaomi 15 Ultra</strong>.</p>
+                    </div>
+
+                    <p>Pada akhirnya, pilihan smartphone terbaik bergantung pada kebutuhan dan preferensi masing-masing pengguna. Kami menyarankan Anda untuk mencoba langsung ketiga perangkat ini di store terdekat sebelum mengambil keputusan pembelian.</p>
+                `
+            },
+            3: {
+                title: "10 Tips Penting Melindungi Data Pribadi Anda dari Ancaman Siber",
+                author: "Budi Santoso",
+                date: "13 Januari 2025",
+                readTime: "6 menit baca",
+                category: "Keamanan Digital",
+                image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=1200",
+                content: `
+                    <p>Di era digital yang semakin terhubung, ancaman terhadap keamanan data pribadi semakin nyata dan berbahaya. Mulai dari pencurian identitas hingga ransomware, kejahatan siber telah menjadi tantangan serius bagi setiap pengguna internet. Berikut adalah 10 tips esensial untuk melindungi data pribadi Anda.</p>
+
+                    <h3>1. Gunakan Password yang Kuat dan Unik</h3>
+                    <p>Password adalah garis pertahanan pertama Anda. Gunakan password yang terdiri dari minimal 12 karakter dengan kombinasi huruf besar, huruf kecil, angka, dan simbol.</p>
+
+                    <blockquote>
+                        "Keamanan siber bukan produk, melainkan proses. Ini tentang membangun kebiasaan baik yang konsisten setiap hari." - Bruce Schneier, Security Expert
+                    </blockquote>
+
+                    <p>Melindungi data pribadi adalah tanggung jawab kita semua. Dengan menerapkan 10 tips di atas, Anda telah mengambil langkah signifikan untuk menjaga keamanan digital Anda. Tetap waspada dan terus update pengetahuan tentang keamanan siber.</p>
+                `
+            },
+            4: {
+                title: "Cara Membuat Website Profesional untuk Pemula: Panduan Lengkap 2025",
+                author: "Diana Putri",
+                date: "12 Januari 2025",
+                readTime: "12 menit baca",
+                category: "Tutorial",
+                image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200",
+                content: `
+                    <p>Di era digital ini, memiliki website profesional bukan lagi sebuah kemewahan, melainkan kebutuhan. Baik Anda seorang freelancer, pemilik bisnis, atau content creator, website adalah kartu nama digital Anda. Kabar baiknya, membuat website sendiri kini lebih mudah dari sebelumnya.</p>
+
+                    <div class="info-box">
+                        <h4>💡 Tips Pro</h4>
+                        <p>Gunakan prinsip "less is more". Website yang bersih dan minimalis cenderung lebih profesional dan nyaman digunakan.</p>
+                    </div>
+
+                    <p>Setelah semua teruji dengan baik, website Anda siap diluncurkan!</p>
+                `
+            },
+            5: {
+                title: "10 Game Terbaik yang Wajib Dicoba di Tahun 2025",
+                author: "Reza Pratama",
+                date: "11 Januari 2025",
+                readTime: "7 menit baca",
+                category: "Gaming",
+                image: "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200",
+                content: `
+                    <p>Industri gaming terus berkembang pesat di tahun 2025, menghadirkan pengalaman bermain yang semakin imersif dan inovatif. Dari game AAA berbudget besar hingga indie game yang penuh kreativitas, berikut adalah 10 game terbaik yang wajib Anda coba tahun ini.</p>
+
+                    <div class="info-box">
+                        <h4>🎮 Platform yang Tersedia</h4>
+                        <p>Sebagian besar game di daftar ini tersedia di PC, PlayStation 5, dan Xbox Series X/S.</p>
+                    </div>
+
+                    <p>Itulah 10 game terbaik yang wajib Anda coba di tahun 2025. Selamat bermain!</p>
+                `
+            },
+            6: {
+                title: "Panduan Lengkap Memilih Paket Internet Rumah Terbaik 2025",
+                author: "Ahmad Fauzi",
+                date: "10 Januari 2025",
+                readTime: "9 menit baca",
+                category: "Internet",
+                image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=1200",
+                content: `
+                    <p>Koneksi internet yang cepat dan stabil telah menjadi kebutuhan primer di era digital. Baik untuk bekerja dari rumah, streaming, gaming, atau sekadar browsing, pemilihan paket internet rumah yang tepat sangat penting.</p>
+
+                    <div class="info-box">
+                        <h4>💡 Tips Hemat</h4>
+                        <p>Banyak provider menawarkan diskon untuk kontrak 12 atau 24 bulan. Pilih paket kontrak untuk mendapatkan harga terbaik.</p>
+                    </div>
+
+                    <p>Dengan mempertimbangkan semua faktor di atas, Anda dapat memilih paket internet rumah yang paling sesuai dengan kebutuhan dan budget Anda.</p>
+                `
+            },
+            7: {
+                title: "7 Aplikasi Produktivitas yang Wajib Ada di Smartphone Anda",
+                author: "Siti Rahma",
+                date: "9 Januari 2025",
+                readTime: "5 menit baca",
+                category: "Tips & Trik",
+                image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200",
+                content: `
+                    <p>Smartphone bukan hanya alat komunikasi, tetapi juga alat produktivitas yang powerful. Dengan aplikasi yang tepat, Anda dapat mengelola tugas, mengatur jadwal, mencatat ide, dan meningkatkan efisiensi kerja Anda secara signifikan.</p>
+
+                    <div class="info-box">
+                        <h4>🌟 Tips Bonus</h4>
+                        <p>Kombinasikan aplikasi-aplikasi di atas untuk hasil maksimal.</p>
+                    </div>
+
+                    <p>Memilih aplikasi produktivitas yang tepat dapat secara signifikan meningkatkan efisiensi dan kualitas kerja Anda.</p>
+                `
+            },
+            8: {
+                title: "Laptop Terbaik untuk Kerja dan Kuliah di Tahun 2025",
+                author: "Budi Santoso",
+                date: "8 Januari 2025",
+                readTime: "11 menit baca",
+                category: "Komputer",
+                image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200",
+                content: `
+                    <p>Memilih laptop yang tepat sangat penting untuk menunjang produktivitas kerja dan kuliah. Dengan begitu banyak pilihan di pasaran, menemukan laptop yang sesuai dengan kebutuhan dan budget bisa menjadi tantangan.</p>
+
+                    <div class="info-box">
+                        <h4>📝 Rekomendasi Berdasarkan Kebutuhan</h4>
+                        <p><strong>Programming/Development:</strong> MacBook Air M3 atau Dell XPS 14<br>
+                        <strong>Desain Grafis:</strong> MacBook Pro 14" atau ASUS ProArt Studiobook<br>
+                        <strong>Office/Browsing:</strong> ASUS VivoBook 15 atau Lenovo IdeaPad Slim 3<br>
+                        <strong>Gaming + Kerja:</strong> ASUS ROG Zephyrus G14 atau Lenovo Legion Slim 5</p>
+                    </div>
+
+                    <p>Pemilihan laptop yang tepat akan berdampak besar pada produktivitas Anda. Pertimbangkan kebutuhan, budget, dan preferensi pribadi Anda sebelum mengambil keputusan. Selamat memilih!</p>
+                `
+            }
+        };
+
+        // ===== PAGE NAVIGATION =====
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+
+            // Show target page
+            document.getElementById(pageId).classList.add('active');
+
+            // Update nav active state
+            document.querySelectorAll('nav a').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('onclick')?.includes(`'${pageId.replace('page-', '')}'`)) {
+                    link.classList.add('active');
+                }
+            });
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // Close mobile menu
+            document.getElementById('navMenu').classList.remove('show');
+        }
+
+        // ===== SHOW ARTICLE =====
+        function showArticle(id) {
+            const article = articles[id];
+            if (!article) return;
+
+            // Set article data
+            document.getElementById('article-title').textContent = article.title;
+            document.getElementById('article-author').textContent = article.author;
+            document.getElementById('article-date').textContent = article.date;
+            document.getElementById('article-read').textContent = article.readTime;
+            document.getElementById('article-breadcrumb-cat').textContent = article.category;
+            document.getElementById('article-breadcrumb-title').textContent = article.title;
+            document.getElementById('article-content').innerHTML = article.content;
+            document.getElementById('article-hero-img').src = article.image;
+            document.getElementById('article-hero-img').alt = article.title;
+
+            // Navigate to article page
+            showPage('page-article');
+        }
+
+        // ===== TOGGLE MOBILE MENU =====
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('show');
+        }
+
+        // ===== COOKIE BANNER =====
+        function acceptCookies() {
+            document.getElementById('cookieBanner').style.display = 'none';
+            localStorage.setItem('cookiesAccepted', 'true');
+        }
+
+        // Check if cookies already accepted
+        if (localStorage.getItem('cookiesAccepted') === 'true') {
+            document.getElementById('cookieBanner').style.display = 'none';
+        }
+
+        // ===== BACK TO TOP =====
+        window.addEventListener('scroll', function() {
+            const btn = document.getElementById('backToTop');
+            if (window.scrollY > 300) {
+                btn.style.display = 'flex';
+            } else {
+                btn.style.display = 'none';
+            }
+        });
+
+        // ===== STRUCTURED DATA (JSON-LD) =====
+        const structuredData = {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "name": "TeknoKita",
+            "url": "https://www.darknet-pool.xyz",
+            "description": "Portal berita teknologi, tips digital, dan tutorial terlengkap di Indonesia.",
+            "publisher": {
+                "@type": "Organization",
+                "name": "TeknoKita",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://www.darknet-pool.xyz/logo.png"
+                }
+            },
+            "potentialAction": {
+                "@type": "SearchAction",
+                "target": "https://www.darknet-pool.xyz/search?q={search_term_string}",
+                "query-input": "required name=search_term_string"
+            }
+        };
+
+        const script = document.createElement('script');
+        script.type = 'application/ld+json';
+        script.text = JSON.stringify(structuredData);
+        document.head.appendChild(script);
+    </script>
+
+</body>
+</html>
